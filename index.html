@@ -3511,5 +3511,32 @@ html, body {
   });
 })();
 </script>
+
+<!-- 生日欢迎界面（临时版） -->
+<style>
+#bday-welcome{position:fixed;inset:0;z-index:99999;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 35%,#1a2438 0%,#0a0f1a 55%,#04060a 100%);color:#e8dcc0;font-family:"STKaiti","KaiTi","Noto Serif SC",serif;padding:24px;box-sizing:border-box}
+#bday-welcome .frame{border:2px solid #b08d3e;outline:1px solid rgba(176,141,62,.45);outline-offset:6px;padding:44px 34px;max-width:560px;width:100%;box-sizing:border-box;background:rgba(10,14,24,.72);box-shadow:0 0 60px rgba(176,141,62,.18) inset,0 0 40px rgba(0,0,0,.6)}
+#bday-welcome .eagle{font-size:15px;letter-spacing:.55em;color:#b08d3e;margin-bottom:18px}
+#bday-welcome h1{font-size:clamp(30px,7vw,46px);margin:0 0 10px;letter-spacing:.08em;color:#f0e2b8;text-shadow:0 2px 14px rgba(176,141,62,.45)}
+#bday-welcome .sub{font-size:clamp(15px,3.6vw,19px);color:#c9b98a;letter-spacing:.28em;margin-bottom:26px}
+#bday-welcome .rule{height:1px;background:linear-gradient(90deg,transparent,#b08d3e,transparent);margin:0 auto 26px;width:82%}
+#bday-welcome p{font-size:clamp(14px,3.4vw,17px);line-height:1.9;color:#d8cba6;margin:0 0 8px}
+#bday-welcome .sign{margin-top:22px;font-size:clamp(15px,3.6vw,18px);color:#e8dcc0;letter-spacing:.2em}
+#bday-welcome button{margin-top:32px;background:linear-gradient(180deg,#3a2f16,#241c0c);color:#f0e2b8;border:1px solid #b08d3e;padding:14px 44px;font-size:18px;letter-spacing:.35em;cursor:pointer;font-family:inherit}
+#bday-welcome button:active{background:#4a3c1c}
+</style>
+<div id="bday-welcome">
+  <div class="frame">
+    <div class="eagle">⚔ FOR THE EMPEROR ⚔</div>
+    <h1>祝周启然<br>十二岁生日快乐</h1>
+    <div class="sub">军 团 空 降 · 大 远 征</div>
+    <div class="rule"></div>
+    <p>十二岁，是少年踏上远征的年纪。</p>
+    <p>愿你如星际战士般勇敢、坚定，</p>
+    <p>在自己的星区里，一路凯旋。</p>
+    <div class="sign">—— 陈伯言 敬赠</div>
+    <button onclick="document.getElementById('bday-welcome').style.display='none'">开始远征</button>
+  </div>
+</div>
 </body>
 </html>
